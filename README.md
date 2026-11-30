@@ -2,6 +2,17 @@
 
 | 표지 | 제목 | 저자 | 발행사항 | 청구기호 | 도서관 |
 |----|----|----|----|----|----|
+| ![](https://image.aladin.co.kr/product/35919/0/cover200/k552037699_1.jpg) | (한 권으로 끝내는) 스마트팜 만들기 : IoT를 활용한 스마트팜 DIY | 김정규 | 서울 : 플루토, 2025 | 630.2085 김74스 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40645/37/cover200/k462131747_1.jpg) | 우리가 공유하는 세계 : 분열의 시대에 답하는 아렌트 철학 | Berkowitz, Roger | 서울 : 푸른숲, 2026 | 320.5092 A681bK신 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/1243/80/cover200/8936311719_1.jpg) | 패턴메이킹 | 신혜순 | 파주 : 교문사, 2011(2016 3쇄) | 646.4072 신94패 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/32220/49/cover200/8920046360_1.jpg) | 의류소재 | 박소현 | 서울 : KNOU Press : 한국방송통신대학교출판문화원, 2023 | 677 박55의 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/33924/4/cover200/k982930038_1.jpg) | 실패하는 vs 성공하는 기업 : 그 결정적 차이 오픈 이노베이션 | 이주열 | 파주 : 광문각출판미디어, 2024 | 658.4063 이76실 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/31862/80/cover200/8968040699_1.jpg) | 탁월하게 나답게 사는 삶 : 자기다움으로 승부하고 선한 영향력으로 살아가라 | 이주열 | 서울 : 꿈을이루는사람들 : 디씨티와이북스(DCTY), 2023 | 158.1 이76탁 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/38836/3/cover200/k962137386_1.jpg) | 주식회사 이주열 : 태어나는 순간 내 삶의 대표이사가 된다 | 이주열 | 서울 : 차선책, 2026 | 158.1 이76주 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40533/23/cover200/k802131729_1.jpg) | 살인 택배 : 정해연 장편소설 | 정해연 | 서울 : 허블, 2026 | 811.37 정93살 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/12804/95/cover200/k652532887_1.jpg) | 한국형 DenverⅡ 검사지침서 : PDQⅡ포함 | 신희선 | 서울 : 현문사, 2017 | 618.92 한16신2 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40641/74/cover200/k262131332_1.jpg) | AI 시대, 인간은 무엇을 배워야 하는가? : 기초로 돌아가라, 질문하라, 관점을 세워라 | 이민석 | 서울 : 골든래빗, 2026 | 371.3 이38a | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40651/30/cover200/k312131144_1.jpg) | (The) RLHF Book 한국어판 : 더 나은 AI를 만드는 LLM 강화학습 이론과 실제 | Lambert, Nathan | 서울 : 책만, 2026 | 006.31 L222rK허 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/39782/23/cover200/k192130202_1.jpg) | 어떻게 살아낼 것인가 : 안개, 절벽, 그리고 내면의 불꽃 | Collins, James C | 서울 : 필름(Feelm), 2026 | 158.1 C712wK고 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40491/27/cover200/k682131216_1.jpg) | 이상한 나라의 경기도민 : 계란 흰자처럼 서울을 둘러싼 1400만의 기쁨과 슬픔 | 이준희 | 서울 : 한겨레 : 한겨레엔, 2026 | 307.760951 이76이 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40473/7/cover200/8901300915_1.jpg) | 나는 코드를 모르는 AI 팀장입니다 : 세상에서 가장 똑똑한 기계를 만드는 곳에서 찾은 인간의 미래 가치 | 정수진 | 파주 : 웅진지식하우스, 2026 | 650.1 정56나 | 중앙도서관 |
@@ -18,7 +29,7 @@
 | ![](https://image.aladin.co.kr/product/40499/73/cover200/k682131415_1.jpg) | 멍키럽 : 인간이라는 동물을 이해하기 위한 18가지 질문 | Sapolsky, Robert M | 파주 : 문학동네, 2026 | 612 S241mK김 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40505/15/cover200/k612131511_1.jpg) | 우리가 카드를 긁는 곳 : 230만 영수증 데이터로 보는 오프라인 소비 트렌드 | 이재흔 | 서울 : 오리지널스 : KT 밀리의 서재, 2026 | 658.8343 이73우 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40334/77/cover200/k592131894_1.jpg) | 슬리핑 북 : 오늘부터 잠이 쉬워지는 수면 생활 안내서 | Romiszewski, Stephanie | 서울 : 어크로스, 2026 | 613.794 R765tK김 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/36538/51/cover200/k452039949_3.jpg) | 미술관에 간 할미 | 할미 | 서울 : 더퀘스트 : 길벗, 2025-2026 | 750.2 할38미 v.2 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/36538/51/cover200/k452039949_3.jpg) | 미술관에 간 할미 | 할미 | 서울 : 더퀘스트 : 길벗, 2025-2026 | 750.2 할38미 v.1~2 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/9962/38/cover200/8968174431_1.jpg) | 다니엘 데론다 | Eliot, George | 서울 : 한국문화사, 2016 | 823.8 E42dK정 v.1~4 | 중앙도서관 |
 | ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Silicon empires: the fight for the future of AI | Srnicek, Nick | Cambridge, UK | 006.3 S774s | 중앙도서관 |
 | ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Tactical and strategic missile guidance | Zarchan, Paul | Reston, VA : American Institute of Aeronatucs and Astronautics, Inc., 2019. | 629.1 Z36t7 v.1~2 | 중앙도서관 |
@@ -41,14 +52,3 @@
 | ![](https://image.aladin.co.kr/product/39577/83/cover200/k132139244_1.jpg) | 콘크리트 유토피아 | 박해천 | 서울 : 워크룸 프레스, 2026 | 307.76 박93콘2 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/39223/73/cover200/k942138987_1.jpg) | 건축은 예술인가 | 김원 | [파주] : 흰소, 2026 | 720.951 김66건2 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40279/45/cover200/k522131483_1.jpg) | 누가 K-Pop을 소유하는가 | 권, 크리스 | 파주 : 혜지원, 2026 | 338.4778 권877누 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/4729/90/cover200/8937408252_1.jpg) | 응 : 문정희 시집 | 문정희 | 서울 : 민음사, 2014 | 811.17 문74응 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40600/31/cover200/k172131839_1.jpg) | 날마다 돌 하나 : 오래된 돌이 전하는 위로와 경이 | 권홍진 | 파주 : 김영사, 2026 | 549.09 권95날 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/39018/68/cover200/8957469214_1.jpg) | 영성과 아동 발달 : 아이와 부모가 함께 성장하는 새로운 과학 | Miller, Lisa | 서울 : 운주사, 2026 | 649.7 M648sK이 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40191/50/cover200/k512131170_1.jpg) | 금융의 종말 : 크립토와 AI가 지배하는 국경 없는 금융의 시대 | 오태민 | 서울 : 거인의정원, 2026 | 332.0285 오883금 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40100/23/cover200/k992130351_1.jpg) | (Again!) 뒤집어본 영문법 | 오성호 | 파주 : 김영사, 2026 | 425 오54뒤3 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/36705/68/cover200/k002030799_1.jpg) | 루이 보나파르트의 브뤼메르 18일 | Marx, Karl | 서울 : 세창, 2025 | 944.07 M392aK최 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40625/77/cover200/8968509557_1.jpg) | 경제학의 침묵을 넘어서 | 홍훈 | 서울 : 연세대학교 출판문화원, 2026 | 330 홍96경 | 중앙도서관 |
-| ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Droit administratif | Waline, Jean | Paris : Lefebvre Dalloz, 2025. | 342.06 W176d30 | 법학도서관 |
-| ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Droit administratif : cours, réflexions et débats | Morand-Deviller, Jacqueline | Paris : LGDJ : un savoir-faire de Lextenso, 2025. | 342.06 M829d19 | 법학도서관 |
-| ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Droit administratif | Petit, Jacques | Paris : LGDJ : un savoir-faire de Lextenso, 2026. | 342.06 P489d20 | 법학도서관 |
-| ![](https://image.aladin.co.kr/product/39103/41/cover200/k102137254_1.jpg) | 건축잡지 미로 | 정림건축문화재단 | 서울 : 마티 : 정림건축문화재단, 2026 | 729 정298건 v.5~6 | 중앙도서관 |
