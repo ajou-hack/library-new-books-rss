@@ -2,6 +2,8 @@
 
 | 표지 | 제목 | 저자 | 발행사항 | 청구기호 | 도서관 |
 |----|----|----|----|----|----|
+| ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Verwaltungsverfahrensgesetz : Kommentar | Ramsauer, Ulrich | München : C.H. Beck, 2026. | 342.0664 K83v27 | 법학도서관 |
+| ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Tort law and the construction of change : studies in the inevitability of history | Abraham, Kenneth S | Charlottesville | 346.03 A159t | 법학도서관 |
 | ![](https://image.aladin.co.kr/product/37015/53/cover200/8918916183_1.jpg) | 기후위기, 환경 그리고 기후형법 : 기후위기에 대한 대응으로서 기후형법 | 김재윤 | 파주 : 法文社, 2025 | 344.046 김73기 | 법학도서관 |
 | ![](https://image.aladin.co.kr/product/37679/43/cover200/8932044759_1.jpg) | 지구법 강좌 : 자연의 권리는 어떻게 현실의 법이 되는가 | 박태현 | 서울 : 문학과지성사, 2025 | 344.046 지16박 | 법학도서관 |
 | ![](https://image.aladin.co.kr/product/40542/43/cover200/k042131827_1.jpg) | 나쁜 남자의 기원 : 남녀 갈등, 성 대결, 그리고 성폭력의 진화 심리학 | Buss, David M | 서울 : 사이언스북스, 2026 | 155.3 B981wK우 | 중앙도서관 |
@@ -50,5 +52,3 @@
 | ![](https://image.aladin.co.kr/product/40447/61/cover200/k482131818_2.jpg) | 내면의 나침반 : 유난스러운 세상에서 조용하게 내 마음을 지키는 법 | Yeo, Lawrence | [서울] : 윌마, 2026 | 158.1 Y46iK강 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40552/74/cover200/k822131027_1.jpg) | 고수의 메모법 : 법원 서기의 노하우에서 탄생한 '스피드 생각 정리 기술' | 좌야아대 | 서울 : 사이드웨이, 2026 | 651.755 좌63고K송 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40500/93/cover200/k112131519_1.jpg) | 다이 엠티 | Henry, Todd | 서울 : 필름, 2026 | 650.1 H524dK이 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40544/15/cover200/8901301016_1.jpg) | 멈춰, 기다려, 하지 마 : '뭐라도 해야 한다'는 조바심에 일을 망치는 당신을 위한 일단 멈춤의 기술 | Anderberg, Johan | 파주 : 웅진지식하우스 : 웅진씽크빅, 2026 | 153.83 A543jK손 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40560/11/cover200/k882131123_1.jpg) | 나에게 하는 말이 내 인생을 바꾼다 : 운이 풀리는 사이토 히토리의 106가지 긍정의 말 | 재등일인 | 파주 : 교보문고, 2026 | 158.1 재27나K황 | 중앙도서관 |
