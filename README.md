@@ -2,6 +2,27 @@
 
 | 표지 | 제목 | 저자 | 발행사항 | 청구기호 | 도서관 |
 |----|----|----|----|----|----|
+| ![](https://image.aladin.co.kr/product/19396/57/cover200/8983948655_1.jpg) | 아이를 빌려드립니다 | Shearer, Alex | 서울 : 미래인 : 미래M&B, 2019(2026 10쇄) | 823.92 S539hK이 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40722/66/cover200/k202131953_1.jpg) | 인스타 매거진 하는 마음 : 좋아하는 걸 했을 뿐인데, 사람들을 끌어당기는 콘텐츠 기획법 | 배동훈 | 서울 : 세미콜론, 2026 | 658.872 인57배 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/37156/85/cover200/893746473x_1.jpg) | 도련님 | 하목수석 | 서울 : 민음사, 2025 | 813.35 하35방K김민 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40651/48/cover200/k192131145_1.jpg) | 예티의 크리스마스 마켓 | 박재연 | 서울 : 후즈갓마이테일, 2026 | 811.37 박73예 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40141/98/cover200/k052131464_1.jpg) | (일상에 바로 쓰는) 일잘러의 바이브 코딩 활용법 : 브랜드 홈페이지, 컬러링 북, 이력서 빌더, 밸런스 게임, 주식 대시보드까지 | 임재희 | 파주 : Jpub(제이펍), 2026 | 006.3 임73일 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40505/59/cover200/k482131513_1.jpg) | 에이전틱 코딩 완성의 기술 : 클로드 코드와 하네스로 AI 코딩의 모든 과정을 설계하고 검증하는 법 | 김플립 | 서울 : 한빛미디어, 2026 | 006.3 김897에 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/37678/72/cover200/8955087144_1.jpg) | 천황제 일본고대국가 | 연민수 | 서울 : 학연문화사, 2025 | 953.2 연38천 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40385/76/cover200/k332131705_2.jpg) | 덧없음에 대하여 : 사라지는 것을 사랑한다는 것 | Freud, Sigmund | 화성 : 페르아미카실렌티아루네, 2026 | 150.1952 F889vK이 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40790/45/cover200/k522131651_1.jpg) | 쌉쌀한 이별맛 맥주 : 조승리 산문 | 조승리 | 서울 : 달, 2026 | 811.47 조57쌉 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40804/16/cover200/k822132861_1.jpg) | 계단 뿌셔 막힘없이 어디로든 : 나와 내 친구들의 망설임 없는 이동을 실현하는 서비스 기획자 이야기 | 박수빈 | 서울 : 세미콜론, 2026 | 362.4 박56계 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40549/65/cover200/k292131927_1.jpg) | 일일 반출록 : 성해나 장편소설 | 성해나 | [서울] : 무제, 2026 | 811.37 성93일 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/38504/39/cover200/8937464497_1.jpg) | 사냥꾼의 스케치 | Turgenev, Ivan Sergeevich | 서울 : 민음사, 2026 | 891.733 T936zK연 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/37632/74/cover200/k022032146_1.jpg) | 더 레이디 인 더 밴 | Bennett, Alan | [고양] : Igloo(이글루), 2025 | 823.914 B471LK류 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/28242/40/cover200/k162835571_1.jpg) | 예술하는 습관 | Bennett, Alan | 서울 : 알마, 2021 | 822.914 B471hK고 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40783/80/cover200/8932476632_1.jpg) | 이니시모어의 중위 | McDonagh, Martin | 서울 : 을유문화사, 2026 | 822.914 M135LK서 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40607/41/cover200/k552131938_1.jpg) | 연극 그리고 디지털 | Blake, Bill | 파주 : 교유서가 : 교유당, 2026 | 792.01 B636tK조 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/21575/44/cover200/894971728x_1.jpg) | 햄릿 | Shakespeare, William | 서울 : 동서문화사, 2019 | 822.33 S527hK신동 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/18684/29/cover200/894971714x_1.jpg) | 말괄량이 길들이기 | Shakespeare, William | 서울 : 동서문화사, 2019 | 822.33 S527aK신 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/880/10/cover200/8949707314_2.jpg) | 데이비드 코퍼필드 | Dickens, Charles | 서울 : 동서문화사, 2011(2024 8쇄) | 823.8 D548dK신 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/18684/31/cover200/8949717166_1.jpg) | 페리클레스 | Shakespeare, William | 서울 : 동서문화사, 2019(2024 2쇄) | 822.33 S527pK신 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/1299/74/cover200/896017081x_1.jpg) | 서양 기독교 세계는 왜 분열되었을까? : 중세·근대 초 | 황대현 | 서울 : 민음인, 2011(2024 3쇄) | 270.6 황23서 | 중앙도서관 |
 | ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Verwaltungsverfahrensgesetz : Kommentar | Ramsauer, Ulrich | München : C.H. Beck, 2026. | 342.0664 K83v27 | 법학도서관 |
 | ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Tort law and the construction of change : studies in the inevitability of history | Abraham, Kenneth S | Charlottesville | 346.03 A159t | 법학도서관 |
 | ![](https://image.aladin.co.kr/product/37015/53/cover200/8918916183_1.jpg) | 기후위기, 환경 그리고 기후형법 : 기후위기에 대한 대응으로서 기후형법 | 김재윤 | 파주 : 法文社, 2025 | 344.046 김73기 | 법학도서관 |
@@ -31,24 +52,3 @@
 | ![](https://image.aladin.co.kr/product/40505/65/cover200/k512131513_1.jpg) | (문제 해결을 위한) AI 에이전트 설계 : 문제 중심 구조로 이해하는 AI 에이전트 실전 구축 가이드 | 이선협 | 서울 : 한빛미디어, 2026 | 006.3 이54a문 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40505/43/cover200/k852131512_1.jpg) | (UX/UI 디자이너를 위한) 실무 피그마 : AI 에이전트와 디자인 시스템, 개발 전달까지 | 정, 클레어 | 서울 : 한빛미디어, 2026 | 005.437 정877실4 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40453/24/cover200/8965404568_1.jpg) | 내가 다시 AI를 처음 공부한다면 : 수식 번역에서 논문 재현, 취업까지. AI 엔지니어가 되는 학습 로드맵 | 권구민 | 부천 : 프리렉, 2026 | 006.3 권16내 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40490/31/cover200/k222131211_1.jpg) | AI 프롬프트 어휘 사전 : 결과의 차이를 만드는 핵심 어휘 100 | 류한석 | 서울 : 클, 2026 | 006.3 류92a결 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40546/44/cover200/k912131923_1.jpg) | (미디어 커뮤니케이션 연구를 위한) UX 리서치 교과서 : 논문 작성과 디자인 실무를 모두 잡는 유저 리서치 | Cirucci, Angela M | 부산 : 유엑스리뷰, 2026 | 004.019 C578uK현 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40483/85/cover200/k172131115_1.jpg) | (팀을 위한) 클로드 코드 완벽가이드 : 개인의 도구에서 팀의 인프라로, AI 생산성을 조직의 성과로 바꾸는 표준·공정·거버넌스 | 윤대희 | 파주 : 위키북스, 2026 | 006.3 윤23클 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40217/44/cover200/k752131473_2.jpg) | 당신의 게임은 이미 실패하고 있다 : 게임은 실패하지 않는다. 구조가 실패할 뿐이다 | 한지훈 | 서울 : 문예사학, 2026 | 658.4012 한78당 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40425/71/cover200/k192131107_1.jpg) | 온톨로지 비법노트 : AI가 진짜 이해하는 지식 구조 | 김정석 | 고양 : 리코멘드, 2026 | 006.332 김74온 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40533/25/cover200/8978017703_1.jpg) | 코딩은 몰라도 논문은 씁니다 : 클로드코드 스킬로 끝내는 텍스트마이닝 논문 | 고민환 | 서울 : 동국대학교출판부, 2026 | 808.066 고38코 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40533/34/cover200/k292131720_1.jpg) | 산책하듯 읽는 AI : 수학 대신 비유로, 코딩 대신 이야기로 이해하는 인공지능의 원리 | Chan, Cupid | 서울 : 길벗, 2026 | 006.35 C454pK양 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40551/31/cover200/k952131024_1.jpg) | 요즘 개발자를 위한 마이크로서비스 아키텍처 : 스프링 부트와 스프링 클라우드로 완성하는 마이크로서비스 아키텍처! | 이도원 | 서울 : 길벗, 2026 | 005.12 이25요 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40473/9/cover200/k472131915_1.jpg) | (바로 배워 바로 쓰는!) 바로바로 파이썬 : 인공지능 시대에 모두를 위한 프로그래밍 기초 체력 자습서 바로 배우고 바로 써먹는 파이썬 입문 | 셀레나 | 서울 : 골든래빗, 2026 | 005.133 셀294바 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40562/71/cover200/k492131229_1.jpg) | 억만장자는 어떻게 세계를 지배하는가 : 거짓된 신화를 넘어 희망의 정치로 | Rhodes, Carl | 서울 : 여문책, 2026 | 305.5234 R476sK오 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40549/47/cover200/k132131926_1.jpg) | 뉴스의 사정 : 당신이 읽는 뉴스는 왜 그렇게 쓰이고 퍼지는가 | 문현웅 | 수원 : 구텐베르크, 2026 | 070.4 문94뉴 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40491/87/cover200/k622131217_1.jpg) | 독재자의 비밀 : 전두환은 어떻게 권력을 훔쳤나, 1979년의 결정적 49일 | 고나무 | 서울 : 스위밍꿀, 2026 | 320.951 전26고2 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40415/72/cover200/k762131901_1.jpg) | 가자로부터 멀리 떨어져 | 배세진 | 고양 : 편않, 2026 | 956.94 가72배 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40533/69/cover200/8972972355_1.jpg) | 커먼즈의 자치론 : 자본주의에 빼앗긴 삶은 어떻게 되찾는가 | 재등행평 | 파주 : 동녘, 2026 | 333.2 커34재K한 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40507/25/cover200/k792131517_1.jpg) | 오래된 미래, 커먼즈 : 한국의 과거와 현재 사례로 살펴본 커먼즈 | 오창현 | 서울 : 황소걸음, 2026 | 307.7 오293오 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40542/53/cover200/k372131827_1.jpg) | 파괴자들 : 사이버 레커 폭로 산업이 만든 진실 이후의 세계 | 강경윤 | 파주 : 스노우폭스북스, 2026 | 302.231 강14파 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40497/8/cover200/k002131317_1.jpg) | 무게에 관하여 : 삶이 무거워지는 순간, 우리에게 필요한 질문들 | 김태균 | 서울 : 쌤앤파커스, 2026 | 158.1 김883무 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40601/76/cover200/k512131832_1.jpg) | 안목 : 기획 천재들의 생존 전략 비밀노트 | 김도균 | 서울 : 동양북스, 2026 | 650.1 김25안 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40447/61/cover200/k482131818_2.jpg) | 내면의 나침반 : 유난스러운 세상에서 조용하게 내 마음을 지키는 법 | Yeo, Lawrence | [서울] : 윌마, 2026 | 158.1 Y46iK강 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40552/74/cover200/k822131027_1.jpg) | 고수의 메모법 : 법원 서기의 노하우에서 탄생한 '스피드 생각 정리 기술' | 좌야아대 | 서울 : 사이드웨이, 2026 | 651.755 좌63고K송 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40500/93/cover200/k112131519_1.jpg) | 다이 엠티 | Henry, Todd | 서울 : 필름, 2026 | 650.1 H524dK이 | 중앙도서관 |
