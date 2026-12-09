@@ -2,6 +2,29 @@
 
 | 표지 | 제목 | 저자 | 발행사항 | 청구기호 | 도서관 |
 |----|----|----|----|----|----|
+| ![](https://image.aladin.co.kr/product/30/42/cover/8937460556_3.jpg) | 모래의 여자 | 안부공방 | 서울 : 민음사, 2021(2026 11쇄) | 813.36 안46사K김2 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/9859/90/cover200/8992272774_1.jpg) | (차선생의) 러시아어 집짓기 | 차진숙 | 서울 : 뿌쉬낀하우스, 2016(2025 5쇄) | 491.78 차78러3 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/32427/83/cover200/k012935094_1.jpg) | NHK 뉴스 3단계 집중전략 | 이용진 | 성남 : 제이에이치프레스(JH Press), 2023 | 413.8 이65n3 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/36069/70/cover200/k512037144_1.jpg) | 교육방법 및 교육공학 : 기초부터 AI 활용까지 | 신나민 | 서울 : 박영story : 피와이메이트, 2025 | 371.3 교66신 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40792/58/cover200/k252132769_1.jpg) | 사이버펑크 : 도래한 기술-파시즘 디스토피아 | Mhalla, Asma | 서울 : 원더박스, 2026 | 321.9 M617cK허 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40286/50/cover200/8999738612_1.jpg) | (초심 상담자를 위한) 위기상담에 관한 99가지 Q＆A : 다양한 위기의 순간, 상담 현장에서 활용할 수 있는 위기평가와 개입 | 김정현 | 서울 : 학지사, 2026 | 158.3 김74위 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40716/88/cover200/k812131857_1.jpg) | 당신의 감정은 언제나 옳다 : 감정의 신호를 읽고 삶의 주도권을 되찾는 법 | Freedman, Joshua M | 서울 : 쌤앤파커스, 2026 | 152.4 F853eK김 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/36800/42/cover200/k892030802_1.jpg) | 상담 및 도움 기술 : 상담사가 되기 위한 핵심 기법 | Neukrug, Edward S | 서울 : 박영story : 피와이메이트, 2025 | 158.3 N486cK서박 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/38896/83/cover200/8999736741_1.jpg) | 청소년 상담 : 이론과 실제 | 정순례 | 서울 : 학지사, 2026 | 362.7 정56청3 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/38934/6/cover200/8999736792_2.jpg) | 학교부적응 상담 | 최준섭 | 서울 : 학지사, 2026 | 371.46 학15최 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/30539/9/cover200/k562830691_1.jpg) | 아동·청소년 문제행동 예방 및 지도의 실제 : 문제행동 예방 및 대응 지침서 | 신재한 | 서울 : 박영story : 피와이메이트, 2022 | 362.7 신73아 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/11738/39/cover200/k682531823_1.jpg) | (상담전문가를 위한) 진로상담의 이론과 실제 | 이재창 | 파주 : 아카데미프레스, 2017 | 371.425 진295이2 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40664/86/cover200/k612131347_1.jpg) | 팔란티어의 제왕 : 창조적 파괴자 피터 틸의 거의 모든 역사 | Chafkin, Max | 서울 : 윌북, 2026 | 338.092 T431cK박 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40685/75/cover200/k202131752_1.jpg) | 포poe문 : 가자, 포한테! | 김혼비 | 파주 : 난다, 2026 | 811.47 김95포 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/32883/37/cover200/k692936318_2.jpg) | 프랑스어 e메일 | 김진수 | 서울 : 한불포럼, 2023 | 448.24 김78프 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40652/9/cover200/k612131146_1.jpg) | 인피니티 머신 : 데미스 허사비스와 딥마인드, AI의 탄생과 초지능을 향한 도전까지 | Mallaby, Sebastian | 서울 : 위즈덤하우스, 2026 | 006.3092 M252iK이 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/36859/86/cover200/k702030405_1.jpg) | 우주안보의 이해와 트렌드 : 우리나라 최초의 우주안보 전문서 | 엄정식 | 서울 : 박영사, 2025 | 358.8 엄74우2 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/35160/57/cover200/k022934113_1.jpg) | 생활체육과 시 | 김소연 | 서울 : 아침달, 2024 | 811.47 김55생 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40793/97/cover200/893747753x_2.jpg) | 아무도 그 아이가 어디로 가는지 무슨 일을 하려는지 묻지 않았다 : 서현범 장편소설 | 서현범 | 서울 : 민음사, 2026 | 811.37 서94아 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40745/6/cover200/k902131256_1.jpg) | 엉뚱한 노마 | Carson, Anne | 서울 : 봄날의책, 2026 | 821.914 C321wK신 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/39990/9/cover200/k022130836_1.jpg) | 편들어 드립니다 | 창천 변호사들 | [고양] : 독, 2026 | 340.02 창83편 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/38497/81/cover200/k582135317_1.jpg) | (환자보고형 건강평가) 측정도구 개발 따라하기 | 이은현 | 파주 : 군자, 2026 | 610.72 이67측 | 중앙도서관 |
+| ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | 피를 마시는 새 : 이영도 판타지 장편소설 | 이영도 | 서울 : 황금가지, 2005(2026 25쇄) | 811.37 이64피 v.1~8 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/19396/57/cover200/8983948655_1.jpg) | 아이를 빌려드립니다 | Shearer, Alex | 서울 : 미래인 : 미래M&B, 2019(2026 10쇄) | 823.92 S539hK이 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/40722/66/cover200/k202131953_1.jpg) | 인스타 매거진 하는 마음 : 좋아하는 걸 했을 뿐인데, 사람들을 끌어당기는 콘텐츠 기획법 | 배동훈 | 서울 : 세미콜론, 2026 | 658.872 인57배 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/37156/85/cover200/893746473x_1.jpg) | 도련님 | 하목수석 | 서울 : 민음사, 2025 | 813.35 하35방K김민 | 중앙도서관 |
@@ -23,32 +46,9 @@
 | ![](https://image.aladin.co.kr/product/880/10/cover200/8949707314_2.jpg) | 데이비드 코퍼필드 | Dickens, Charles | 서울 : 동서문화사, 2011(2024 8쇄) | 823.8 D548dK신 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/18684/31/cover200/8949717166_1.jpg) | 페리클레스 | Shakespeare, William | 서울 : 동서문화사, 2019(2024 2쇄) | 822.33 S527pK신 | 중앙도서관 |
 | ![](https://image.aladin.co.kr/product/1299/74/cover200/896017081x_1.jpg) | 서양 기독교 세계는 왜 분열되었을까? : 중세·근대 초 | 황대현 | 서울 : 민음인, 2011(2024 3쇄) | 270.6 황23서 | 중앙도서관 |
+| ![](https://image.aladin.co.kr/product/40550/1/cover200/8930042503_1.jpg) | 한국언론의 사상과 실천 : 한국 저널리즘의 계몽주의, 자유주의, 공화주의 | 임상원 | 파주 : 나남, 2026 | 079.51 임52한 | 중앙도서관 |
 | ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Verwaltungsverfahrensgesetz : Kommentar | Ramsauer, Ulrich | München : C.H. Beck, 2026. | 342.0664 K83v27 | 법학도서관 |
 | ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | Tort law and the construction of change : studies in the inevitability of history | Abraham, Kenneth S | Charlottesville | 346.03 A159t | 법학도서관 |
 | ![](https://image.aladin.co.kr/product/37015/53/cover200/8918916183_1.jpg) | 기후위기, 환경 그리고 기후형법 : 기후위기에 대한 대응으로서 기후형법 | 김재윤 | 파주 : 法文社, 2025 | 344.046 김73기 | 법학도서관 |
 | ![](https://image.aladin.co.kr/product/37679/43/cover200/8932044759_1.jpg) | 지구법 강좌 : 자연의 권리는 어떻게 현실의 법이 되는가 | 박태현 | 서울 : 문학과지성사, 2025 | 344.046 지16박 | 법학도서관 |
 | ![](https://image.aladin.co.kr/product/40542/43/cover200/k042131827_1.jpg) | 나쁜 남자의 기원 : 남녀 갈등, 성 대결, 그리고 성폭력의 진화 심리학 | Buss, David M | 서울 : 사이언스북스, 2026 | 155.3 B981wK우 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40684/21/cover200/k822131759_1.jpg) | 색다른 미술관 : 예술가는 왜 그 색을 사랑했을까 | 이정우 | 서울 : 북트리거, 2026 | 701.85 이74색 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40723/87/cover200/k422131956_1.jpg) | 아이, 로봇 | Asimov, Isaac | 서울 : 황금가지, 2026 | 823.914 A832iK강 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/37679/76/cover200/k722032343_1.jpg) | 언젠가 전혀 이렇지 않을 것이다 : 다중 차별 넘어 서로를 연결하기 | 조승리 | 서울 : 사슴뿔, 2025 | 305.908 언74조 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40745/10/cover200/k102131256_1.jpg) | 21세기 한국의 문명전환 : 자본주의를 넘어 | 임현진 | 파주 : 아카넷, 2026 | 303.40951 임94이 | 중앙도서관 |
-| ![](https://library.ajou.ac.kr/assets/images/ajou/common/default-item-img.png) | 알케마이즈드 : 센린유 장편소설 | SenLinYu | 서울 : Vanta(반타) : 오팬하우스, 2026 | 823.92 S477aK이 v.1~3 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40745/33/cover200/8936435817_1.jpg) | 뉴 잭 스윙 : 박서련 소설집 | 박서련 | 파주 : 창비, 2026 | 811.37 박54뉴 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/4075/45/cover200/8954624804_1.jpg) | 최선은 그런 것이에요 : 이규리 시집 | 이규리 | 파주 : 문학동네, 2014(2026 18쇄) | 811.17 이16최 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/34275/41/cover200/k102932163_1.jpg) | 기밀문건 속 한국전쟁 | 심지화 | 서울 : PNAworld(피엔에이월드), 2024 | 951.72 심78조K김 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/36763/90/cover200/k082030397_1.jpg) | 친구여, 나의 삶에서 내가 그대 삶 속의 그대에게 씁니다 | Li, Yiyun | 홍천군 : 코호북스, 2025 | 824.92 L693dK구 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40755/95/cover200/k432131459_1.jpg) | 내가 숨 쉬는 모든 곳 : 천선란 소설집 | 천선란 | 서울 : 허블, 2026 | 811.37 천54내 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40126/94/cover200/k832131767_1.jpg) | 진로 독서 워크북 : 읽고 생각하고 미래를 그리자! | 곽상경 | 서울 : 씨마스, 2026 | 371.425 곽52진 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40385/0/cover200/k942131702_1.jpg) | AI 시대, 진로 방향 찾기 | 안계훈 | 이천 : 마음기록소, 2026 | 371.425 안14a | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/35919/0/cover200/k552037699_1.jpg) | (한 권으로 끝내는) 스마트팜 만들기 : IoT를 활용한 스마트팜 DIY | 김정규 | 서울 : 플루토, 2025 | 630.2085 김74스 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40645/37/cover200/k462131747_1.jpg) | 우리가 공유하는 세계 : 분열의 시대에 답하는 아렌트 철학 | Berkowitz, Roger | 서울 : 푸른숲, 2026 | 320.5092 A681bK신 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/1243/80/cover200/8936311719_1.jpg) | 패턴메이킹 | 신혜순 | 파주 : 교문사, 2011(2016 3쇄) | 646.4072 신94패 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/32220/49/cover200/8920046360_1.jpg) | 의류소재 | 박소현 | 서울 : KNOU Press : 한국방송통신대학교출판문화원, 2023 | 677 박55의 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/33924/4/cover200/k982930038_1.jpg) | 실패하는 vs 성공하는 기업 : 그 결정적 차이 오픈 이노베이션 | 이주열 | 파주 : 광문각출판미디어, 2024 | 658.4063 이76실 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/31862/80/cover200/8968040699_1.jpg) | 탁월하게 나답게 사는 삶 : 자기다움으로 승부하고 선한 영향력으로 살아가라 | 이주열 | 서울 : 꿈을이루는사람들 : 디씨티와이북스(DCTY), 2023 | 158.1 이76탁 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/38836/3/cover200/k962137386_1.jpg) | 주식회사 이주열 : 태어나는 순간 내 삶의 대표이사가 된다 | 이주열 | 서울 : 차선책, 2026 | 158.1 이76주 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40499/53/cover200/896626557x_1.jpg) | 야생 학습 : 불확실성의 시대, 학습은 왜 더 중요해졌는가 | 김창준 | 서울 : 인사이트, 2026 | 371.3 김82야 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40560/25/cover200/k482131124_1.jpg) | 바이브 코딩 도전기 : 내가 쓰려고 만든 앱이 앱 스토어 1위까지 | 김솔 | 서울 : 길벗, 2026 | 005.26 김55바 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40505/65/cover200/k512131513_1.jpg) | (문제 해결을 위한) AI 에이전트 설계 : 문제 중심 구조로 이해하는 AI 에이전트 실전 구축 가이드 | 이선협 | 서울 : 한빛미디어, 2026 | 006.3 이54a문 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40505/43/cover200/k852131512_1.jpg) | (UX/UI 디자이너를 위한) 실무 피그마 : AI 에이전트와 디자인 시스템, 개발 전달까지 | 정, 클레어 | 서울 : 한빛미디어, 2026 | 005.437 정877실4 | 중앙도서관 |
-| ![](https://image.aladin.co.kr/product/40453/24/cover200/8965404568_1.jpg) | 내가 다시 AI를 처음 공부한다면 : 수식 번역에서 논문 재현, 취업까지. AI 엔지니어가 되는 학습 로드맵 | 권구민 | 부천 : 프리렉, 2026 | 006.3 권16내 | 중앙도서관 |
